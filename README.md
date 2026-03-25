@@ -2,6 +2,8 @@
 
 Wireshark is widely regarded as the premier packet analysis tool for understanding and troubleshooting network traffic. Whether you are a network engineer, security analyst, systems administrator, or developer dealing with distributed systems, Wireshark provides the visibility required to inspect protocols, diagnose problems, and verify behavior across layers of the network stack.
 
+[***WIRESHARK***](https://wireshark.store)
+
 What is Wireshark and why it matters
 
 At its core, Wireshark captures and processes packet-level data as it traverses network interfaces, enabling you to see exactly what is being transmitted. This low-level visibility makes it indispensable for tasks such as performance tuning, protocol debugging, forensic analysis, and threat hunting. Observing network traffic at the packet level reveals details that higher-level logs and metrics cannot provide, including retransmissions, timing patterns, malformed frames, and protocol anomalies.
